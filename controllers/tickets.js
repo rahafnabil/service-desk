@@ -41,7 +41,7 @@ const edit = async (req, res) => {
         return res.render('error.ejs', { message: 'Only the owner can do this.' })
     }
 
-    res.render('tickets/edit.ejs', { tickets: foundTicket })
+    res.render('tickets/edit.ejs', { ticket: foundTicket })
 }
 
 const update = async (req, res) => {
