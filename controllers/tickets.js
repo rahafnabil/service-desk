@@ -20,7 +20,7 @@ const create = async (req, res) => {
 }
 
 const show = async (req, res) => {
-    const foundTicket = await Ticket.findById(req.params.id).populate('owner', 'username')
+    const foundTicket = await Ticket.findById(req.params.ticketId).populate('owner', 'username')
 
     if (!foundTicket) {
         return res.render('error.ejs', { message: 'Ticket not found.' })
