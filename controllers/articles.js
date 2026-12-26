@@ -3,7 +3,7 @@ const Article = require('../models/article')
 const index = async (req, res) => {
     const foundArticles = await Article.find()
     console.log(foundArticles)
-    res.render('articles/index.ejs', { article: foundArticles })
+    res.render('articles/index.ejs', { articles: foundArticles })
 }
 
 const showNewForm = (req, res) => {
