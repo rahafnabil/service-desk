@@ -13,7 +13,7 @@ const showNewForm = (req, res) => {
 const create = async (req, res) => {
     const createdArticle = await Article.create(req.body)
     console.log(createdArticle)
-    res.redirect('/article')
+    res.redirect('/articles')
 }
 
 const show = async (req, res) => {
