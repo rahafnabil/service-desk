@@ -7,7 +7,7 @@ const index = async (req, res) => {
 }
 
 const showNewForm = (req, res) => {
-    res.render('tickets/news.ejs')
+    res.render('tickets/new.ejs')
 }
 
 const create = async (req, res) => {
